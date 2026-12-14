@@ -1,0 +1,17 @@
+# Original pilot pins (Python 3.12+; Python 3.13 was used originally).
+numpy==2.3.0
+scipy==1.18.1
+scikit-learn==1.9.1
+threadpoolctl>=3.1
+kagglehub==1.0.3
+
+# Full experiment / feature extraction / plotting.
+# Exact historical versions for these packages were not supplied.
+xgboost>=2.1,<4
+biopython>=1.84,<2
+matplotlib>=3.8,<4
+pandas>=2.2,<4
+requests>=2.31,<3
+torch>=2.4,<3
+transformers>=4.45,<5
+safetensors>=0.4,<1
